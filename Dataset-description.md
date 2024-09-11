@@ -1,10 +1,18 @@
 **Source**
+Patient data were collected during studies conducted by Professor Adrianna Mostowska.
+
 
 **Description**
+In the dataset, there were obtained results categorized into three cohorts: healthy individuals, those with cleft palates, and those with dental abnormalities. 
+Each row in the dataset represented a unique variant of a gene. It is noteworthy that within a single gene, each patient frequently exhibited multiple variants, which later proved significant during exploration and analysis. Most variants were silent mutations, having no impact on the encoded protein.
+
 
 **Target**
+Gen Name assessment
+Cleft palate and hypodontia are genetic conditions that become apparent after birth. There is no need to predict whether patients has the disease or not as they are apparent. The predictive models may help to identify the disease only in the prenatal period.
 
 **Success metrics**
+High precision and real (F1-Score)
 
 **Columns description**
 
